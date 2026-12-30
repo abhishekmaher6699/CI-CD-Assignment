@@ -26,25 +26,25 @@
 
 # Successful Workflow
 
-![Successful Workflow](images\succesful_workflow.png)
+![Successful Workflow](./images/succesful_workflow.png)
 
 # Failed Workflow
 
-![Failed Workflow](images\failed_Workflow.png)
+![Failed Workflow](./images/failed_Workflow.png)
 
-# New version Workflow
+# New Version Workflow
 
-![Failed Workflow](images\update.png)
+![New Version Workflow](./images/update.png)
 
-# Rollback demo
+# Rollback Demo
 
-![Rollback workflow](images\revert.png)
+![Rollback Workflow](./images/revert.png)
 
-![Rollback workflow](images\rollback_flow.png)
+![Rollback Flow](./images/rollback_flow.png)
 
-# Live website
+# Live Website
 
-![Failed Workflow](images\page.png)
+![Live Website](./images/page.png)
 
 ### Learning Objectives
 
