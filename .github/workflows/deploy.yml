@@ -53,7 +53,7 @@ jobs:
               uses: actions/configure-pages@v5
 
             - name: Upload website files
-              uses: actions/upload-pages-artifacts@v4
+              uses: actions/upload-pages-artifact@v4
               with: 
                 path: './starter-project'
             
