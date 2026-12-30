@@ -23,7 +23,7 @@ jobs:
 
             - name: Check if starter-project/index.html exists
               run: |
-                if [ ! -f start-project/index.html ]; then
+                if [ ! -f starter-project/index.html ]; then
                     echo "Error: index.html not found!"
                     exit 1
                 fi
@@ -41,7 +41,7 @@ jobs:
             
             - name: Check if title tag exists in the index.html file
               run: |
-                if ! grep '<title>' index.html; then
+                if ! grep '<title>' starter-project/index.html; then
                     echo "Error: Title tag doesnt exist"
                     exit 1
                 
